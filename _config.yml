@@ -184,6 +184,9 @@ exclude:
   - LICENSE
   - rollup.config.js
   - package*.json
+  # Keep the 2023 posts out of the build (unpublished from the live site).
+  # The source files stay in the repository; remove this entry to publish them again.
+  - _posts
 
 jekyll-archives:
   enabled: [categories, tags]
